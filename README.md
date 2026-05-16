@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm frhanaakhtar 👋
+
+BSCS Student at University of Education Lahore  
+Learning Java, Python, Web Development & AI  
+Passionate about Software Engineering and Problem Solving
+
+## Skills
+- HTML/CSS
+- MySQL
+- Android Basics## Hi there 👋
 
 <!--
 **frhanaakhtar/frhanaakhtar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
